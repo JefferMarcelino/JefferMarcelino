@@ -16,7 +16,7 @@ I'm a **Data Platform Engineer at [Vodacom Mozambique](https://www.vm.co.mz/)**,
 Running my own products keeps me honest about users, payments and what every technical choice costs.
 
 - **[Jeffito](https://jeffito.app/)**: an AI writing assistant for students, with real citations, quizzes and mobile money payments. 30,000 users so far.
-- **[BeLoved](https://www.thebeloved.app/)**: personal web pages couples make for each other, paid with mobile money in Mozambique and Angola. About 2,500 pages created. I do the product, the code, the pricing and the ads.
+- **[BeLoved](https://www.thebeloved.app/)**: personal web pages people give as gifts (to a partner, a mother, a best friend), sold in Mozambique, Angola and Portugal. More than 13,000 pages built, 2,300 of them paid. I do the product, the code, the pricing, the marketing and the ads.
 
 ### Right now
 
